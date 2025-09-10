@@ -1,0 +1,237 @@
+/* General Styles */
+
+body {
+
+  margin: 0;
+
+  font-family: "Arial", sans-serif;
+
+  background: #f4f4f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+  transition: background 0.3s, color 0.3s;
+
+}
+
+/* Header */
+
+header {
+
+  background: #4a90e2;
+
+  color: white;
+
+  padding: 40px 15px;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  font-size: 2.2rem;
+
+  margin: 0;
+
+}
+
+/* Typing effect cursor */
+
+.typing {
+
+  border-right: 3px solid white;
+
+  display: inline-block;
+
+  padding-right: 5px;
+
+  animation: blink 0.7s step-end infinite;
+
+}
+
+@keyframes blink {
+
+  50% {
+
+    border-color: transparent;
+
+  }
+
+}
+
+/* Navigation */
+
+nav {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  background: #333;
+
+  padding: 12px 0;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+}
+
+nav a {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: color 0.3s;
+
+}
+
+nav a:hover {
+
+  color: #4a90e2;
+
+}
+
+nav button {
+
+  cursor: pointer;
+
+  background: #4a90e2;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 15px;
+
+  border-radius: 5px;
+
+  font-size: 14px;
+
+  transition: background 0.3s;
+
+}
+
+nav button:hover {
+
+  background: #357ac9;
+
+}
+
+/* Sections */
+
+section {
+
+  max-width: 1000px;
+
+  margin: 30px auto;
+
+  padding: 20px;
+
+  background: white;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+  transition: background 0.3s, color 0.3s;
+
+}
+
+h2 {
+
+  color: #4a90e2;
+
+  margin-bottom: 15px;
+
+}
+
+/* Projects */
+
+.project {
+
+  margin-bottom: 15px;
+
+  padding: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 6px;
+
+  transition: transform 0.2s;
+
+}
+
+.project:hover {
+
+  transform: translateY(-3px);
+
+}
+
+/* Footer */
+
+footer {
+
+  text-align: center;
+
+  background: #333;
+
+  color: white;
+
+  padding: 15px 0;
+
+  margin-top: 30px;
+
+}
+
+/* Dark Mode */
+
+.dark-mode {
+
+  background: #1e1e1e;
+
+  color: #f4f4f9;
+
+}
+
+.dark-mode section {
+
+  background: #2c2c2c;
+
+}
+
+.dark-mode nav {
+
+  background: #111;
+
+}
+
+.dark-mode nav a {
+
+  color: #ddd;
+
+}
+
+.dark-mode nav a:hover {
+
+  color: #4a90e2;
+
+}
+
+.dark-mode footer {
+
+  background: #111;
+
+}
